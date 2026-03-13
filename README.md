@@ -13,7 +13,7 @@ The system models weapons, armor, perks, and legendary effects as modular stat m
 - Extensible architecture for future game updates
 
 ## Architecture
-
+```text
 Build
 ↓
 Stat Engine
@@ -23,7 +23,7 @@ Combat Simulator
 Scoring System
 ↓
 Optimization Engine
-
+```
 ## Future Work
 
 - Weapon mod support
