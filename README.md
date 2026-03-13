@@ -15,13 +15,13 @@ The system models weapons, armor, perks, and legendary effects as modular stat m
 ## Architecture
 ```text
 Build
-↓
+    ↓
 Stat Engine
-↓
+    ↓
 Combat Simulator
-↓
+    ↓
 Scoring System
-↓
+    ↓
 Optimization Engine
 ```
 ## Future Work
