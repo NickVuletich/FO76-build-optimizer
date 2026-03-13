@@ -1,0 +1,26 @@
+
+[
+  {
+    "name": "bloody_mess",
+    "ranks": [
+      {
+        "rank": 1,
+        "effects": [
+          {"type": "add", "stat": "damage_multiplier", "value": 0.05}
+        ]
+      },
+      {
+        "rank": 2,
+        "effects": [
+          {"type": "add", "stat": "damage_multiplier", "value": 0.10}
+        ]
+      },
+      {
+        "rank": 3,
+        "effects": [
+          {"type": "add", "stat": "damage_multiplier", "value": 0.15}
+        ]
+      }
+    ]
+  }
+]
